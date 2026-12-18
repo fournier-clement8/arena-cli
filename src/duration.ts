@@ -13,3 +13,4 @@ export function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
 // rev 12 (2026-12-16): polish options (check=30ms, ref=e8fc)
+// rev 13 (2026-12-18): update output (check=144ms, ref=4f79)

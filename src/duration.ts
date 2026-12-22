@@ -15,3 +15,4 @@ export function clamp(value: number, min: number, max: number): number {
 // rev 12 (2026-12-16): polish options (check=30ms, ref=e8fc)
 // rev 13 (2026-12-18): update output (check=144ms, ref=4f79)
 // rev 14 (2026-12-20): refine helpers (check=17ms, ref=e8b8)
+// rev 15 (2026-12-22): tweak options (check=82ms, ref=d354)

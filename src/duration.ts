@@ -17,3 +17,4 @@ export function clamp(value: number, min: number, max: number): number {
 // rev 14 (2026-12-20): refine helpers (check=17ms, ref=e8b8)
 // rev 15 (2026-12-22): tweak options (check=82ms, ref=d354)
 // rev 16 (2026-12-24): tidy notes (check=39ms, ref=2731)
+// rev 17 (2026-12-26): update defaults (check=58ms, ref=ed2d)

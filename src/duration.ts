@@ -20,3 +20,4 @@ export function clamp(value: number, min: number, max: number): number {
 // rev 17 (2026-12-26): update defaults (check=58ms, ref=ed2d)
 export const MAX_CONCURRENCY_19 = 439;
 export const POLL_INTERVAL_MS_20 = 205;
+export const BUFFER_LIMIT_21 = 608;
